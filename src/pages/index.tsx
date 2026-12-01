@@ -19,11 +19,6 @@ import bannerVenda from "@/assets/banner_ponto.png"
 
 import about from "@/assets/asa_sobre.png"
 
-import acBannerOne from "@/assets/ac_banner_1.png"
-
-import acBannerTwo from "@/assets/ac_banner_2.png"
-
-import acBannerThree from "@/assets/ac_banner_3.png"
 
 import logo from "@/assets/asaLogo.png"
 
@@ -216,37 +211,7 @@ const homePage = () =>{
 
       </div>
 
-     <!-- <div className="w-full h-auto py-3 my-3 bg-sky-100">
-        <section className="containerScreen">
-          <div className="flex flex-wrap flex-row">
-            <section className="basis-1/4">
-              <div className="p-2">
-
-              </div>
-            </section>
-
-            <section className="basis-full md:basis-1/2 lg:basis-1/4">
-              <div className="p-2">
-                <Image src={acBannerOne} alt="Banner Apresentação 1" className="object-cover rounded"/>
-              </div>
-            </section>
-
-            <section className="basis-full md:basis-1/2 lg:basis-1/4">
-              <div className="p-2">
-                <Image src={acBannerTwo} alt="Banner Apresentação 2" className="object-cover rounded"/>
-              </div>
-            </section>
-
-            <section className="basis-full md:basis-1/2 lg:basis-1/4">
-              <div className="p-2">
-                <Image src={acBannerThree} alt="Banner Apresentação 3" className="object-cover rounded"/>
-              </div>
-            </section>
-          </div>
-        </section>
-      </div>
-      -->
-
+     
       <div className="w-full h-auto">
 
         <div className="containerScreen">
