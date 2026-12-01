@@ -245,7 +245,7 @@ const homePage = () =>{
           </div>
         </section>
       </div>
-      --!>
+      -->
 
       <div className="w-full h-auto">
 
