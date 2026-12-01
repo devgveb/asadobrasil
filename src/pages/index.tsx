@@ -216,7 +216,7 @@ const homePage = () =>{
 
       </div>
 
-      <div className="w-full h-auto py-3 my-3 bg-sky-100">
+     <!-- <div className="w-full h-auto py-3 my-3 bg-sky-100">
         <section className="containerScreen">
           <div className="flex flex-wrap flex-row">
             <section className="basis-1/4">
@@ -245,6 +245,7 @@ const homePage = () =>{
           </div>
         </section>
       </div>
+      --!>
 
       <div className="w-full h-auto">
 
