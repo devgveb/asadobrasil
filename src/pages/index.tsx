@@ -19,11 +19,6 @@ import bannerVenda from "@/assets/banner_ponto.png"
 
 import about from "@/assets/asa_sobre.png"
 
-import acBannerOne from "@/assets/ac_banner_1.png"
-
-import acBannerTwo from "@/assets/ac_banner_2.png"
-
-import acBannerThree from "@/assets/ac_banner_3.png"
 
 import logo from "@/assets/asaLogo.png"
 
@@ -216,36 +211,7 @@ const homePage = () =>{
 
       </div>
 
-      <div className="w-full h-auto py-3 my-3 bg-sky-100">
-        <section className="containerScreen">
-          <div className="flex flex-wrap flex-row">
-            <section className="basis-1/4">
-              <div className="p-2">
-
-              </div>
-            </section>
-
-            <section className="basis-1/4">
-              <div className="p-2">
-                <Image src={acBannerOne} alt="Banner Apresentação 1" className="object-cover rounded"/>
-              </div>
-            </section>
-
-            <section className="basis-1/4">
-              <div className="p-2">
-                <Image src={acBannerTwo} alt="Banner Apresentação 2" className="object-cover rounded"/>
-              </div>
-            </section>
-
-            <section className="basis-1/4">
-              <div className="p-2">
-                <Image src={acBannerThree} alt="Banner Apresentação 3" className="object-cover rounded"/>
-              </div>
-            </section>
-          </div>
-        </section>
-      </div>
-
+     
       <div className="w-full h-auto">
 
         <div className="containerScreen">
@@ -258,25 +224,27 @@ const homePage = () =>{
                     <p className="text-xl font-bold">Encontre o mix ideal para o seu varejo.</p>
                 </div>
                 <form className="flex  flex-wrap flex-row">
-                    <div className="md:basis-full lg:basis-1/2 md:pr-2">
+                    <div className="basis-full lg:basis-1/2 md:pr-2">
                       <label>Nome</label>
                       <input type="text" className="w-full h-auto p-3 rounded text-md border-1 border-gray-200" placeholder="Digite seu nome"/>
                     </div>
 
-                    <div className="md:basis-full lg:basis-1/2 md:pl-2">
+                    <div className="basis-full lg:basis-1/2 md:pl-2">
                       <label>Cidade</label>
                       <input type="text" className="w-full h-auto p-3 rounded text-md border-1 border-gray-200" placeholder="Digite seu nome"/>
                     </div>
 
-                    <div className="md:basis-full lg:basis-1/2 md:pr-2">
+                    <div className="basis-full lg:basis-1/2 md:pr-2">
                       <label>E-mail</label>
                       <input type="text" className="w-full h-auto p-3 rounded text-md border-1 border-gray-200" placeholder="Digite seu nome"/>
                     </div>
 
-                    <div className="md:basis-full lg:basis-1/2 md:pl-2">
+                    <div className="basis-full lg:basis-1/2 md:pl-2">
                       <label>Mensagem</label>
                       <textarea  className="w-full h-auto p-3 rounded text-md border-1 border-gray-200" placeholder="Digite seu nome"/>
                     </div>
+
+                    <button className="bg-green-500 text-white rounded py-3 px-10 font-bold cursor-pointer">Enviar Mensagem</button>
                 </form>
               </div>
             
@@ -297,6 +265,12 @@ const homePage = () =>{
         </div>
 
       </div>
+
+      <footer className="w-full h-auto bg-blue-950">
+        <div className="containerScreen">
+          <p className="text-center text-white p-5">© {new Date().getFullYear()} Desenvolvido por Gabriel Belo. Todos os direitos reservados.</p>
+        </div>
+      </footer>
     </main>
   )
 }
